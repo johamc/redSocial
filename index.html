@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sobre Mí</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles/reset.css" />
+</head>
+<body>
+
+  <div class="container">
+  <!-- Columna izquierda -->
+  <aside class="columna-izquierda">
+    <img src="johana.png" alt="Foto de Johana" class="foto-perfil" />
+    <h1>Johana Monsalve</h1>
+    <p>
+      Estudiante de Full Stack e Ingeniería en Ciencia de Datos.
+      Enfocada en crear experiencias digitales amigables y eficientes.
+      Con muchas ganas de trabajar en el sector tecnológico.
+    </p>
+    </aside>
+
+
+<main class="contenido">
+  <section class="actividades-wrapper">
+
+    <!-- ✅ Formulario separado -->
+    <div class="formulario-box">
+      <h2>Red Social</h2>
+      <form id="actividadForm">
+        <input type="text" id="titulo" placeholder="Título" required />
+        <input type="text" id="descripcion" placeholder="Descripción" required />
+        <input type="file" accept="imagen" id="imagen" required />
+        <button type="submit">Publicar</button>
+        
+      </form>
+    </div>
+
+    <!-- ✅ Tarjetas aparte, ocupan todo el ancho -->
+    <div class="caja-actividades">
+      <div id="listaActividades"></div>
+    </div>
+
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

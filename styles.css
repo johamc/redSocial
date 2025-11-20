@@ -1,0 +1,143 @@
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  display: flex;
+}
+
+.container {
+  display: flex;
+  
+}
+
+.container p{
+  color: #fff;
+  margin-top: 20px;
+}
+
+.container h1{
+  color: #fff;
+}
+
+.columna-izquierda {
+  flex: 1;
+  background: rgba(180, 183, 209, 1); 
+  text-align: center;
+  padding: 20px 40px;
+}
+
+.foto-perfil {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.tecnologias {
+  margin-top: 20px;
+}
+
+.tarjetas-tecnologias {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.tarjeta img {
+  width: 60px;
+}
+
+.contenido {
+  flex: 2;
+  background: #e9e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+.actividades-wrapper {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.formulario-box {
+  background: #bba9cc;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: 0 auto; /* Centrar formulario */
+}
+
+.formulario-box h2{
+  text-align: center;
+  padding: 20px;
+  font-size: 40px;
+  color: #fff;
+  
+}
+
+#actividadForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#actividadForm input {
+  padding: 12px;
+  border: none;
+}
+
+#actividadForm button {
+  padding: 12px;
+  background: #3a33ff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  display: block;
+  width: 150px;
+  margin: 10px auto 0;
+}
+
+.caja-actividades {
+  background: #e9e7eb;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 30px;
+  color: #fff;
+}
+
+#listaActividades {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+
+.actividad-card {
+  background: #bba9cc;
+  padding: 15px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  position: relative; /* Para que el botón se posicione dentro */
+}
+
+.actividad-card img {
+  width: 100%;
+  height: 150px;   /* O la altura que quieras */
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.btn-like {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+}
